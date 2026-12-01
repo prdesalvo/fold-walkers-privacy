@@ -24,7 +24,8 @@
   <meta name="twitter:description" content="Bend your iPhone Duo to tilt the terrain and bring the walkers home.">
   <meta name="twitter:image" content="https://prdesalvo.github.io/fold-walkers-privacy/fold-walkers/assets/share-v1.jpg">
   <meta name="twitter:image:alt" content="Walkers cross two tilted islands to reach a lighthouse.">
-  <link rel="stylesheet" href="style.css">
+  <link rel="preload" as="image" href="assets/folded-harbor.jpg">
+  <link rel="stylesheet" href="style.css?v=folded-hero">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -42,8 +43,13 @@
           <a class="store" href="https://apps.apple.com/app/id6832130732">App Store listing</a>
           <p class="platforms">For iPhone and iPad. Hinge controls on iPhone Duo.</p>
         </div>
-        <figure>
-          <img src="assets/01-folding-harbor.jpg" width="1600" height="736" alt="Two grass-covered islands meet over blue water, opening a trail to the lighthouse." fetchpriority="high">
+        <figure class="harbor-figure">
+          <div class="device-stage" role="img" aria-label="The folding harbor on a partially open display. Two islands meet to open a trail to the lighthouse.">
+            <div class="folded-device" aria-hidden="true">
+              <div class="device-panel device-panel-left"></div>
+              <div class="device-panel device-panel-right"></div>
+            </div>
+          </div>
           <figcaption>The folding harbor</figcaption>
         </figure>
       </div>

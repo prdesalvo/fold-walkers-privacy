@@ -37,8 +37,67 @@ nav { flex-wrap: wrap; }
 .store { display: inline-block; margin-block: 1.4rem .55rem; padding: .53rem 1rem; border-radius: .6rem; background: var(--gold); color: var(--ink); font-weight: 750; }
 .store:focus-visible { outline-color: #fff; }
 .platforms, figcaption { color: var(--foam); font-size: .9rem; }
-.hero figure img { border: .3rem solid #397487; border-radius: 1.1rem; }
-figcaption { margin-top: .55rem; }
+.harbor-figure { min-width: 0; }
+.device-stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  padding-block: clamp(1rem, 4vw, 2.7rem) clamp(1.3rem, 4vw, 2.4rem);
+  perspective: 68rem;
+  perspective-origin: 48% 39%;
+}
+.device-stage::before {
+  position: absolute;
+  inset: 74% 6% 8%;
+  background: radial-gradient(ellipse at center, #061a23c4, transparent 71%);
+  transform: rotate(-8deg);
+  content: "";
+}
+.folded-device {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: 91%;
+  aspect-ratio: 1600 / 1126;
+  transform: rotateX(12deg) rotateY(-17deg) rotateZ(-9deg);
+  transform-style: preserve-3d;
+}
+.device-panel {
+  position: relative;
+  border: clamp(.2rem, .45vw, .38rem) solid #182b35;
+  background-image: url("assets/folded-harbor.jpg");
+  background-size: 200% 100%;
+  background-repeat: no-repeat;
+  background-color: #35879c;
+  box-shadow: 0 0 0 1px #8198a5, 0 .24rem 0 .05rem #081a24;
+  backface-visibility: hidden;
+}
+.device-panel::after {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  content: "";
+}
+.device-panel-left {
+  border-right: 0;
+  border-radius: 1rem 0 0 1rem;
+  background-position: left center;
+  transform: rotateY(29deg);
+  transform-origin: right center;
+}
+.device-panel-left::after {
+  background: linear-gradient(to left, #12334255, transparent 13%);
+}
+.device-panel-right {
+  border-left: 0;
+  border-radius: 0 1rem 1rem 0;
+  background-position: right center;
+  transform: rotateY(-32deg);
+  transform-origin: left center;
+}
+.device-panel-right::after {
+  background: linear-gradient(to right, #122f4040, transparent 11%);
+}
+.harbor-figure figcaption { margin-top: .2rem; text-align: center; }
 .crossings { padding-block: clamp(2.5rem, 7vw, 5.4rem); }
 .intro { max-width: 44rem; margin-top: .9rem; color: var(--muted); }
 .examples { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.7rem, 5vw, 4rem); margin-top: 2rem; }
@@ -54,6 +113,9 @@ figcaption { margin-top: .55rem; }
 .policy p { margin-top: 1rem; }
 @media (max-width: 48rem) {
   .hero-grid, .examples { grid-template-columns: 1fr; }
+  .hero-grid { gap: 1.4rem; }
+  .harbor-figure { max-width: 35rem; margin-inline: auto; width: 100%; }
+  .device-stage { padding-top: clamp(2.5rem, 20vw - 1.75rem, 6.5rem); perspective: 51rem; }
 }
 @media (max-width: 27rem) {
   .wrap { width: calc(100% - 2rem); }
