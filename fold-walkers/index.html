@@ -25,7 +25,7 @@
   <meta name="twitter:image" content="https://prdesalvo.github.io/fold-walkers-privacy/fold-walkers/assets/share-v1.jpg">
   <meta name="twitter:image:alt" content="Walkers cross two tilted islands to reach a lighthouse.">
   <link rel="preload" as="image" href="assets/folded-harbor.jpg">
-  <link rel="stylesheet" href="style.css?v=single-screen">
+  <link rel="stylesheet" href="style.css?v=duo-product-render">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -44,9 +44,20 @@
           <p class="platforms">For iPhone and iPad. Hinge controls on iPhone Duo.</p>
         </div>
         <figure class="harbor-figure">
-          <div class="folded-device">
-            <img src="assets/folded-harbor.jpg" width="1600" height="1126" alt="Fold Walkers gameplay. Two grass-covered islands join to open a trail to the lighthouse.">
-          </div>
+          <svg class="folded-device" viewBox="283 300 580 512" role="img" aria-labelledby="harbor-image-title">
+            <title id="harbor-image-title">Fold Walkers gameplay on a partially folded iPhone Duo. Two grass-covered islands join to open a trail to the lighthouse.</title>
+            <defs>
+              <!-- Match the front body and display in the Night Sky iPhone Duo render from apple.com/shop/buy-iphone/iphone-duo. -->
+              <clipPath id="duo-front">
+                <path d="M340 301 C309 301 286 321 286 357 V752 C286 790 308 810 340 810 H863 V301 Z"/>
+              </clipPath>
+              <clipPath id="duo-display">
+                <path d="M339 317 570 338 800 317 C821 315 834 329 835 353 V757 C835 782 823 796 800 794 L570 774 339 794 C319 795 306 781 306 758 V355 C306 331 318 316 339 317 Z"/>
+              </clipPath>
+            </defs>
+            <image href="assets/iphone-duo-night-sky.png" width="940" height="1112" clip-path="url(#duo-front)"/>
+            <image href="assets/folded-harbor.jpg" x="306" y="317" width="529" height="477" preserveAspectRatio="xMidYMid slice" clip-path="url(#duo-display)"/>
+          </svg>
         </figure>
       </div>
     </section>

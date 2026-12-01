@@ -43,19 +43,10 @@ nav { flex-wrap: wrap; }
   filter: drop-shadow(0 .35rem .55rem #08162080);
 }
 .folded-device {
-  --outline: polygon(0 0, 50% 1.7%, 100% 0, 100% 100%, 0 100%);
+  display: block;
   width: 85%;
+  height: auto;
   margin-inline: auto;
-  padding: clamp(.18rem, .45vw, .32rem);
-  border: 1px solid #8796a0;
-  border-radius: clamp(.7rem, 1.8vw, 1.4rem);
-  background: #0b1218;
-  clip-path: var(--outline);
-}
-.folded-device img {
-  width: 100%;
-  border-radius: clamp(.5rem, 1.4vw, 1.12rem);
-  clip-path: var(--outline);
 }
 .crossings { padding-block: clamp(2.5rem, 7vw, 5.4rem); }
 .intro { max-width: 44rem; margin-top: .9rem; color: var(--muted); }
